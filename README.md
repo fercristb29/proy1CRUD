@@ -94,6 +94,10 @@ La interfaz del portal se diseñó a partir de **SB Admin 7.0.7**, una plantilla
 
 Crédito de la plantilla a [Start Bootstrap](https://startbootstrap.com/template/sb-admin), con [licencia MIT](https://github.com/StartBootstrap/startbootstrap-sb-admin/blob/v7.0.7/LICENSE).
 
+### Tema visual "Esmeralda"
+
+La interfaz usa un tema propio, definido en `sistema_escolar/static/css/tema.css`, que se aplica sobre SB Admin sin cambiar modelos, vistas ni rutas. Incluye barra superior y menú lateral claros, portada de inicio, login en pantalla dividida y tablas rediseñadas. Los cambios y la forma de personalizar los colores están en [docs/REDISENO.md](docs/REDISENO.md).
+
 ### Modelo de datos
 
 | Modelo | Tabla | Campos principales |
