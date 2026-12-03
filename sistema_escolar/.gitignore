@@ -1,4 +1,18 @@
-﻿__pycache__/
-*.pyc
-db.sqlite3
+﻿
+# Entornos virtuales
+entorno/
 .venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Base de datos local
+db.sqlite3
+
+# Variables de entorno
+.env
+
+# Configuración del editor
+.vscode/
