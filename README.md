@@ -19,7 +19,7 @@ Aplicación web académica desarrollada con Django. La configuración actual uti
 El entorno local verificado usa **Python 3.14.4**, **Django 6.1.2** y SQLite. Si ya tienes una copia del proyecto, entra en la carpeta donde está `manage.py` y crea el entorno virtual. Para obtener una copia desde GitHub, usa Git.
 
 ```bash
-git clone https://github.com/Michellee234/DjangoEscuela.git
+git remote set-url origin https://github.com/fercristb29/proy1CRUD.git
 cd DjangoEscuela/sistema_escolar
 ```
 
